@@ -1,0 +1,87 @@
+
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inicio - Tienda Neón</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body data-page="index" data-category="">
+<nav class="navbar navbar-expand-sm">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">Tienda <span style="color:var(--neon)">Neón</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+      aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <form class="d-flex order-sm-2" role="search" id="topSearchForm">
+        <input class="form-control me-2 bg-dark text-white border-light" id="topSearchInput" type="search" placeholder="Buscar" aria-label="Search">
+        <button class="btn btn-outline-success" id="topSearchBtn" type="submit">Buscar</button>
+      </form>
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 order-sm-1 align-items-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="deportes.html">Deportes</a></li>
+        <li class="nav-item"><a class="nav-link" href="tecnologia.html">Tecnología</a></li>
+        <li class="nav-item"><a class="nav-link" href="videojuegos.html">Videojuegos</a></li>
+        <li class="nav-item"><a class="nav-link" href="mascotas.html">Mascotas</a></li>
+        <li class="nav-item"><a class="nav-link" href="ropa.html">Ropa</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Información</a>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li><a class="dropdown-item" href="nosotros.html">Nosotros</a></li>
+            <li><a class="dropdown-item" href="servicios.html">Servicios</a></li>
+            <li><a class="dropdown-item" href="portafolio.html">Portafolio</a></li>
+            <li><a class="dropdown-item" href="blog.html">Blog</a></li>
+            <li><a class="dropdown-item" href="contacto.html">Contacto</a></li>
+          </ul>
+        </li>
+        <button id="cartToggle" class="btn cart-btn ms-3">Carrito <span id="cartCount" class="badge">0</span></button>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div id="pageBanner" class="banner-neon" style="background-image:url('img/banners/banner_info.jpg')">
+  <div class="banner-overlay"><h1>Bienvenido</h1><p>Explora nuestra tienda</p></div>
+</div>
+
+<main class="container">
+  <div class="card p-4 neon-caption">
+    <h2 class="text-danger">Bienvenido a Tienda Neón</h2>
+    <p>Selecciona una categoría o usa el buscador para encontrar tus productos.</p>
+  </div>
+  <h3 class="mt-4">Productos destacados</h3>
+  <div id="products"></div>
+</main>
+
+<aside id="cartPanel" class="cart-panel" aria-hidden="true">
+  <h5>Tu carrito</h5>
+  <div class="cart-items"></div>
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-top:12px">
+    <div class="small-muted">Total: <strong class="cart-total">$0.00</strong></div>
+    <div style="display:flex; gap:8px">
+      <button id="clearCart" class="btn">Vaciar</button>
+      <button id="checkoutBtn" class="btn primary">Pagar</button>
+    </div>
+  </div>
+</aside>
+
+<footer class="p-4">
+  <div class="container-fluid d-flex flex-column flex-md-row justify-content-between align-items-center">
+    <p class="mb-2 mb-md-0 text-white-50">© 2025 Ds-Technology</p>
+    <div class="d-flex flex-wrap justify-content-center justify-content-md-end">
+      <a href="contacto.html" class="text-decoration-none me-3"><i class="bi bi-person-circle"></i> Contacto</a>
+      <a href="Politica.html" class="text-decoration-none me-3"><i class="bi bi-file-earmark-lock-fill"></i> Política</a>
+      <a href="Terminos.html" class="text-decoration-none me-3"><i class="bi bi-journal-text"></i> Términos</a>
+      <a href="blog.html" class="text-decoration-none"><i class="bi bi-chat-dots-fill"></i> Blog</a>
+    </div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/app.js"></script>
+<script>window.addEventListener('DOMContentLoaded', function(){ window.shopInit && window.shopInit(); });</script>
+</body>
+</html>

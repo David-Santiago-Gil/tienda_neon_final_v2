@@ -1,0 +1,1 @@
+tienda_neon_final_v2\n\nAbre index.html con Live Server. Reemplaza imágenes en img/ con tus fotos.
